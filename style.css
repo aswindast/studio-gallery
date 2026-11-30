@@ -1,0 +1,165 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    background-color: rgb(252, 255, 255);
+    padding: 15px;
+   
+    width: 100%;
+
+    
+}
+.navbar{
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 50px 0 30px;
+}
+.logo{
+    letter-spacing: -1px;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+.buttonspec{
+    background-color: #ffffff;
+    border-radius: 4px;
+    border: 2px solid black;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 550;
+    cursor: pointer;
+}
+.navright{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    
+}
+.navright a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 550;
+    color: black;
+    letter-spacing: -1px;
+
+    
+}
+.categories{
+    display: flex;
+    gap:10px;
+    margin-bottom: 15px;
+
+
+
+}
+.categories button{
+    background-color:hsl(0, 40%, 91%);
+    border: none;
+    font-size: 12px;
+    border-radius: 4px;
+    padding: 4px 6px;
+    font-weight: bolder;
+    cursor: pointer;
+    flex-wrap: wrap;
+
+
+
+    
+}
+.categories .bold {
+    background-color: black;
+    color: white;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 400px;
+    
+    gap: 6px;
+    max-width:max-content;
+    margin: 8px 0;
+}
+.gallery img{
+    
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    
+    
+    
+    
+
+}
+.img1 {
+    grid-column: span 1;
+    grid-row: span 1;
+  
+}
+.img7 {
+    grid-column: span 3;
+    grid-row: span 2;
+}
+.img3 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img4 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img5 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img6 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img2 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img8 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img9 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img10 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img11 {
+    grid-column: span 3;
+    grid-row: span 2;
+    object-position: 30% 65%;
+
+}
+.img12 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+.img14     {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+
+
+
+
+
+
+
+
+
